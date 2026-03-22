@@ -1,0 +1,13 @@
+/worldstrat
+/data
+checkpoint_latest.pt
+discriminator_epoch10.pt
+generator_epoch5.pt
+generator_epoch10.pt
+generator_epoch15.pt
+generator_epoch20.pt
+generator_epoch25.pt
+generator_epoch30.pt
+generator_epoch35.pt
+generator_epoch40.pt
+generator_epoch45.pt
