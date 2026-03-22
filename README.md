@@ -73,7 +73,7 @@ download(
 import os
 os.makedirs("./worldstrat/hr", exist_ok=True)
 os.makedirs("./worldstrat/lr", exist_ok=True)
-```
+```mp`s
 
 ```bash
 tar -xzf data/hr_dataset_raw.tar.gz -C ./worldstrat/hr/
@@ -174,8 +174,6 @@ A system reboot mid-training required checkpoint resume. Checkpoints are saved e
 **Cross-sensor domain gap.** Sentinel-2 and SPOT6 have different spectral responses, contrast profiles, and atmospheric correction pipelines. The model must learn spatial upscaling and implicit sensor transfer simultaneously.
 
 **Temporal mismatch.** LR and HR pairs were acquired at different dates, sometimes different seasons. Where snow-covered LR is paired with summer HR, the task is ill-posed regardless of model capacity.
-
-**Compute constraints.** MPS backend does not support fp16 training or multiprocessing DataLoaders stably. Full-image training at 640x640 was ~120 min/epoch, requiring the switch to patch-based training (~8 min/epoch).
 
 ---
 
